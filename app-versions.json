@@ -7,6 +7,7 @@
     "com.Ziatzoraf.JustCube": { "minVersionCode": 0 },
     "com.chilllands.palmvice": { "minVersionCode": 0 },
     "com.chilllands.criticalreactor": { "minVersionCode": 3 },
-    "com.chilllands.chillterra": { "minVersionCode": 0 }
+    "com.chilllands.chillterra": { "minVersionCode": 0 },
+    "com.chilllands.aiproblem": { "minVersionCode": 0 }
   }
 }
