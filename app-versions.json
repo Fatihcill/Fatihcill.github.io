@@ -9,6 +9,7 @@
     "com.chilllands.criticalreactor": { "minVersionCode": 3 },
     "com.chilllands.chillterra": { "minVersionCode": 0 },
     "com.chilllands.aiproblem": { "minVersionCode": 0 },
-    "com.chilllands.megamine": { "minVersionCode": 0 }
+    "com.chilllands.megamine": { "minVersionCode": 0 },
+    "com.chilllands.triaterra": { "minVersionCode": 0 }
   }
 }
