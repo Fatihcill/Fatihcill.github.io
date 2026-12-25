@@ -2,7 +2,7 @@
   "apps": {
     "com.Ziatzoraf.Countryballwar": { "minVersionCode": 0 },
     "com.ziatzoraf.Defendtheplanet": { "minVersionCode": 0 },
-    "com.chilllands.ageofballs": { "minVersionCode": 0 },
+    "com.chilllands.ageofballs": { "minVersionCode": 10 },
     "com.chilllands.stickbox": { "minVersionCode": 0 },
     "com.Ziatzoraf.JustCube": { "minVersionCode": 0 },
     "com.chilllands.palmvice": { "minVersionCode": 0 },
