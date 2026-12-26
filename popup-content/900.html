@@ -1,0 +1,93 @@
+
+	<div class="desc">
+		<div class="post-box">
+			<h2 class="h-title">Kingdom of Pandoria</h2>
+									<div class="info-list">
+				<ul>
+										<li><strong>Created By:</strong> Panteon &mdash; Client Developer: Fatih Çil</li>
+										<li><strong>Date:</strong> 2023 - 2025</li>
+										<li><strong>Game Engine:</strong> Unity</li>
+									</ul>
+			</div>
+						<div class="blog-content">
+		<div data-elementor-type="wp-post" data-elementor-id="900" class="elementor elementor-900">
+						<section class="elementor-section elementor-top-section elementor-element elementor-section-boxed elementor-section-height-default" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-widget elementor-widget-text-editor" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+				<div class="fs-5">
+<h1>Kingdom of Pandoria (CANCELLED)</h1>
+</div>
+<div class="fs-5">
+<p>I worked as a client developer on this midcore, massively multiplayer online strategy game at Panteon between 2023 and 2025. During its soft-launch phase the game was published under the names <strong>&#8220;Rise of Gods&#8221;</strong>, <strong>&#8220;Rise of Heroes &#8211; Survival&#8221;</strong> and <strong>&#8220;Kingdom of Pandoria&#8221;</strong>. The project was cancelled after it did not reach its targets &#8212; but it was a huge engineering playground and the biggest production codebase I have worked on.</p>
+<h3>About the Game</h3>
+<p>Kingdom of Pandoria was a classic 4X-style mobile MMO strategy game: thousands of players shared a persistent world map split into realms, where they built and upgraded their kingdoms, gathered resources, trained armies and watched them march across the map in real time to besiege enemy cities, capture points of interest and fight world bosses. On top of the core loop sat alliance systems (chat, alliance wars, territory control), a hero collection with active skills and rarity tiers, VIP/economy progression and live-ops events.</p>
+<p>What made it special for me was the amount of side content: the game shipped several built-in <strong>minigames</strong> &#8212; Wave Defense, RPG Battle, Runner, Strike Mission and a PvE Campaign &#8212; each playing like a small standalone game reusing the shared gameplay framework.</p>
+<h3>My Contributions</h3>
+<ul>
+<li><strong>Game UI:</strong> Built and maintained a large share of the game&#8217;s UI screens on top of the in-house <em>Datus</em> data-binding framework, from army and hero management to battle and economy screens.</li>
+<li><strong>Wave Defense &amp; RPG Battle minigames:</strong> Implemented boss fight sequences, hero active-skill states, power scaling of enemy waves and a shared joystick controller used across all minigames.</li>
+<li><strong>Dynamic Atlas System:</strong> Worked on a runtime texture-atlas system that packs UI sprites on the fly to cut draw calls and memory usage.</li>
+<li><strong>Shader warm-up pipeline:</strong> Built tooling that generates shader variant collections and pre-warms them at startup to eliminate runtime hitches.</li>
+<li><strong>Replay &amp; asset systems:</strong> Contributed to the battle replay system and the asset pipeline/addressables tooling.</li>
+<li><strong>Formation System:</strong> Helped improve the army formation system &#8212; character slot formations and character state management for units marching on the world map.</li>
+</ul>
+<h3>Tech Stack</h3>
+<ul>
+<li><strong>Engine:</strong> Unity 2022 LTS with the Universal Render Pipeline (URP), Cinemachine, the new Input System and AI Navigation.</li>
+<li><strong>Architecture:</strong> A custom subsystem-based client architecture with 60+ isolated modules (game loop, asset management, animation, batch rendering, replay, tutorial, localization&#8230;), wired together with C# source generators (Roslyn) to remove boilerplate.</li>
+<li><strong>Async &amp; performance:</strong> UniTask-based async flows, Burst-compiled jobs and Unity Collections for hot paths, custom batch rendering, memory snapshot and texture-optimization tooling.</li>
+<li><strong>Networking:</strong> Real-time communication with the MMO backend over WebSockets with MessagePack binary serialization.</li>
+<li><strong>UI:</strong> In-house <em>Datus.UI</em> reactive data-binding framework plus a runtime dynamic atlas system for UI sprites.</li>
+<li><strong>Live-ops &amp; pipeline:</strong> In-house SDK suite for auth, push notifications, IAP and analytics; Jenkins CI with automated test subsystems &#8212; and even an in-house Stable Diffusion pipeline that the art team used for concept iterations.</li>
+</ul>
+<p>Gameplay video:</p>
+						</div>
+				</div>
+						<div class="elementor-element elementor-widget elementor-widget-video" data-element_type="widget">
+				<div class="elementor-widget-container">
+					<iframe src="https://www.youtube.com/embed/_BYswL8EzbQ" title="Kingdom of Pandoria gameplay" style="width:100%;aspect-ratio:16/9;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-section-boxed elementor-section-height-default" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-widget elementor-widget-image" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+													<img width="452" height="314" src="/wp-content/uploads/2026/06/kop-battle.png" class="attachment-large size-large" alt="Kingdom of Pandoria - siege battle on the world map" loading="lazy" />													</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-widget elementor-widget-image" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+													<img width="259" height="194" src="/wp-content/uploads/2026/06/kop-ruletheland.png" class="attachment-large size-large" alt="Kingdom of Pandoria - Rule the Land" loading="lazy" />													</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-section-boxed elementor-section-height-default" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-widget elementor-widget-image" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+													<img width="1280" height="594" src="/wp-content/uploads/2026/06/kop-worldmap.png" class="attachment-large size-large" alt="Kingdom of Pandoria - world map (development build)" loading="lazy" />													</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+				</div>
+		</div>
+	</div>
