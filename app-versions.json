@@ -10,6 +10,7 @@
     "com.chilllands.chillterra": { "minVersionCode": 2 },
     "com.chilllands.aiproblem": { "minVersionCode": 0 },
     "com.chilllands.megamine": { "minVersionCode": 6 },
-    "com.chilllands.triaterra": { "minVersionCode": 0 }
+    "com.chilllands.triaterra": { "minVersionCode": 0 },
+    "com.chilllands.highwaysurvival": { "minVersionCode": 0 }
   }
 }
